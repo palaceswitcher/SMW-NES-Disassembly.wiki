@@ -1,0 +1,1 @@
+Levels are well... levels. In this context, they refer to any rooms the player can access. There are 29 main levels accessible from the map and 4 sub-levels that appear within levels.
