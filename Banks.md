@@ -1,4 +1,4 @@
-Memory banks, often referred to simply as banks, are an essential part of effective memory management for larger NES games. Through the use of bank switching mappers, different chunks of program or graphical data, referred to as PRG and CHR respectively, can be dynamically swapped out when needed. In SMW NES, PRG banks are always divided into 8K, and outside of the overworld, where background banks are 2K, the CHR is divided into 1K banks for both sprites and background tiles.\
+Memory banks, often referred to simply as banks, are an essential part of effective memory management for larger NES games. Through the use of bank switching mappers, different chunks of program or graphical data, referred to as PRG and CHR banks respectively, can be dynamically swapped out when needed. In SMW NES, PRG banks are always divided into 8K, and outside of the overworld, where background banks are 2K, the CHR is divided into 1K banks for both sprites and background tiles.\
 \
 Info on each PRG bank can be found below. Note that ROM locations exclude the 16-byte iNES header, so if your hex editor includes the header, as most do, you'll have to add hex `$10` to each address.
 
