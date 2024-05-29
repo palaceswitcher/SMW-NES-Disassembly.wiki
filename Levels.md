@@ -21,7 +21,7 @@ Yoshi House Table: `52C86 - 52C8C (Bank 41, $AC86 - $AC8C)`
 ***
 
 # Level Data
-Levels are stored as uncompressed screens of raw metatile data, which are arranged by tables in the tileset data (see [below](#tileset-data)). Metadata pertaining to the level, such as music data, its PRG bank, and tileset, are stored separately from the levels in ROM locations below [ADD LINK].
+Levels are stored as uncompressed screens of raw metatile data, which are arranged by tables in the tileset data (see [below](#tilesetlayout-data)). Metadata pertaining to the level, such as music data, its PRG bank, and tileset, are stored separately from the levels in ROM locations below [ADD LINK].
 
 ## Tileset/Layout Data
 Each level has a tileset attached to it, which contains set of metatiles used by the level. The PRG bank of the tileset as well as the tileset number used by each level is stored in a level's metadata, can be found here [ADD LINK].
