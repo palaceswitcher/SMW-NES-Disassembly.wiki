@@ -24,7 +24,7 @@ Info on each PRG bank can be found below. Note that ROM locations exclude the 16
 |50|`8000-9FFF`|`64000-65FFF`|Various objects.|
 |51|`E000-FFFF`|`66000-67FFF`|Movement data for various objects.|
 |52|`A000-BFFF`|`68000-69FFF`|OAM handler.|
-|53|`8000-9FFF`|`6A000-6BFFF`|Various object.|
+|53|`8000-9FFF`|`6A000-6BFFF`|Various objects.|
 |54|`A000-BFFF`|`6C000-6DFFF`|Object handler.|
 |55|`8000-9FFF`|`6E000-6FFFF`|Various objects.|
 |56|`8000-9FFF`|`70000-71FFF`|Various objects.|
@@ -32,5 +32,5 @@ Info on each PRG bank can be found below. Note that ROM locations exclude the 16
 |58 - 59|`8000-BFFF`|`74000-77FFF`|Sound driver & sound data.|
 |60|`8000-9FFF`|`78000-79FFF`|Unknown and likely unused. Mainly padded with the sound driver.|
 |61|`A000-BFFF`|`7A000-7BFFF`|Level handler.|
-|62|`C000-DFFF`|`7C000-7DFFF`|Unknown and likely unused. Some sort of data bank.|
+|62|`C000-DFFF`|`7C000-7DFFF`|Unused duplicate of bank 47|
 |63|`E000-FFFF`|`7E000-7FFFF`|Core game engine. Contains main loop, handles NMIs, etc.|
